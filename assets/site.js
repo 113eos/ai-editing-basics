@@ -1,0 +1,24 @@
+(()=>{
+ const mediaPath=/\.(?:avif|bmp|gif|jpe?g|png|svg|webp|mp4|m4v|mov|webm|ogv|mp3|wav|flac)$/i;
+ document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video'))e.preventDefault()});
+ document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;try{if(mediaPath.test(new URL(a.href,location.href).pathname))e.preventDefault()}catch{}});
+ document.querySelectorAll('video').forEach(v=>{v.setAttribute('controlslist','nodownload');v.setAttribute('draggable','false')});
+ document.querySelectorAll('img').forEach(img=>img.setAttribute('draggable','false'));
+ const slides=[...document.querySelectorAll('.slide')], map=document.getElementById('coursemap'), dir=document.getElementById('directory'), materials=document.getElementById('materials'), items=document.getElementById('directory-items');
+ const groups=new Map();
+ slides.forEach((s,i)=>{const c=s.dataset.ch; if(!groups.has(c))groups.set(c,[]);const a=document.createElement('a');a.href='#slide-'+(i+1);a.dataset.slide=String(i+1);a.innerHTML=`<small>${String(i+1).padStart(2,'0')}</small><span>${s.dataset.title}</span>`;groups.get(c).push(a)});
+ const names=['开场 / 目标','剪映基础 / 工程与操作','景别 / 镜头语言','进阶技法 / 节奏与蒙太奇','AI 音乐 / 配乐设计','AI 音效 / 声音设计','收尾 / 作业'];
+ const summaries=['10′','45′','35′','35′','30′','20′','5′'];
+ const mapItems=document.getElementById('map-items');
+ groups.forEach((links,c)=>{const g=document.createElement('section');g.className='directory-group';const h=document.createElement('h3');h.textContent=names[+c]||'课程内容';g.append(h,...links);items.append(g);const first=links[0]?.href.match(/slide-(\d+)/)?.[1];if(first){const card=document.createElement('a');card.className='mapcard';card.href='#slide-'+first;card.dataset.slide=first;card.innerHTML=`<span>${String(+c).padStart(2,'0')} / ${links.length} 页</span><b>${names[+c]||'课程内容'}</b><small>${summaries[+c]||''}</small><small>第 ${first} 页起 · 点击进入</small>`;mapItems.append(card)}});
+ const materialCard=document.createElement('button');materialCard.type='button';materialCard.className='mapcard material-mapcard';materialCard.dataset.openMaterials='';materialCard.innerHTML='<span>课程配套物料</span><b>资料</b><small>练习素材包 · 提示词手册 · 检查清单 · 评分表</small><small>点击查看</small>';mapItems.append(materialCard);
+ let index=0;
+ function go(n,hash=true){index=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.hidden=i!==index);document.getElementById('prev').disabled=index===0;document.getElementById('next').disabled=index===slides.length-1;document.getElementById('pagecount').textContent=`${String(index+1).padStart(2,'0')} / ${slides.length}`;slides[index].scrollTop=0;if(hash)history.replaceState(null,'','#slide-'+(index+1));window.scrollTo(0,0)}
+ window.addEventListener('hashchange',()=>{const match=location.hash.match(/^#slide-(\d+)$/);if(match)go(+match[1]-1,false)});
+ document.getElementById('prev').onclick=()=>go(index-1);document.getElementById('next').onclick=()=>go(index+1);document.getElementById('pagecount').onclick=()=>{dir.hidden=false;map.hidden=true};document.getElementById('dirbtn').onclick=()=>{dir.hidden=!dir.hidden;map.hidden=true};document.getElementById('mapbtn').onclick=()=>{map.hidden=!map.hidden;dir.hidden=true};document.getElementById('close-dir').onclick=()=>dir.hidden=true;document.getElementById('materialbtn').onclick=()=>{materials.hidden=!materials.hidden;dir.hidden=true;map.hidden=true};document.getElementById('close-materials').onclick=()=>materials.hidden=true;document.addEventListener('click',e=>{if(!e.target.closest('[data-open-materials]'))return;e.preventDefault();materials.hidden=false;dir.hidden=true;map.hidden=true});
+ function jumpFrom(e){const a=e.target.closest('[data-slide]');if(!a)return;e.preventDefault();dir.hidden=true;map.hidden=true;go(+a.dataset.slide-1)}dir.addEventListener('click',jumpFrom);map.addEventListener('click',jumpFrom);
+ document.addEventListener('click',async e=>{const b=e.target.closest('.copy-button');if(!b)return;const text=b.closest('.prompt').querySelector('pre').innerText;try{await navigator.clipboard.writeText(text);b.textContent='已复制'}catch{const ta=document.createElement('textarea');ta.value=text;document.body.append(ta);ta.select();document.execCommand('copy');ta.remove();b.textContent='已复制'}setTimeout(()=>b.textContent='复制完整提示词',1500)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){dir.hidden=true;map.hidden=true;materials.hidden=true;return}if(!dir.hidden||!map.hidden||!materials.hidden)return;if(e.key==='ArrowRight'){go(index+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(index-1);e.preventDefault()}});
+ const start=+(location.hash.match(/slide-(\d+)/)||[])[1];go(start?start-1:0,false);
+})();
