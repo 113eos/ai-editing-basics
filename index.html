@@ -6,6 +6,18 @@
 <title>剪辑入门标准课｜Token学院</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/hunger-lessons/lesson.css">
+<style>
+#practicebtn,.practice-label{background:var(--blue);color:white}
+.practice-label{display:inline-block;padding:.2em .55em;vertical-align:middle;font:700 .55em var(--sans)}
+#practice-list{width:min(540px,94vw);max-height:85svh;box-sizing:border-box;padding:22px;color:var(--ink);border:1px solid var(--rule);overflow:auto}
+#practice-list::backdrop{background:#11172866}
+#practice-list form{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#practice-list h2,#practice-list ol{margin:0;padding:0}
+#practice-list li{list-style:none;padding:14px 0;border-bottom:1px solid var(--rule)}
+#practice-list p{margin:5px 0;font-size:15px}
+#practice-list a{color:var(--blue)}.practice-jump{font-weight:700}
+@media(max-width:600px){.brand .day{display:none}.top-actions{gap:3px}.top-actions button{font-size:12px;padding:6px}.topbar{padding-inline:8px}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -17,6 +29,7 @@
   <div class="top-actions">
     <button id="mapbtn" type="button">课程地图</button>
     <button id="dirbtn" type="button">目录</button>
+    <button id="practicebtn" type="button" aria-haspopup="dialog">练习</button>
     <button id="materialbtn" type="button">资料</button>
   </div>
 </header>
@@ -129,9 +142,9 @@
   <div class="content"><p class="keyline">导出前必做：完整播放一遍，检查字幕错字、黑帧、爆音、音画不同步</p><figure class="jianying-figure export-figure"><img src="assets/剪映导出面板-四个参数与封面标注.png" alt="剪映导出面板标注：封面单独导出静帧，分辨率课上用 1080P，格式 MP4 编码 H.264，帧率 30 fps，码率推荐或较高，导出前完整播放检查"><figcaption>剪映导出面板：四个参数（分辨率、帧率、码率、格式/编码）与封面。橙色标出本图需要改的两处——分辨率从 720P 改为 1080P，编码从 HEVC 改为 H.264。</figcaption></figure><div class="table-wrap"><table><tr><th>项目</th><th>设置</th><th>说明</th></tr><tr><td>分辨率</td><td>1080P</td><td>平台压缩后再高的分辨率也会被降，1080P 是性价比最优解</td></tr><tr><td>帧率</td><td>30 fps</td><td>与工程一致；有大量慢动作素材时可导 60 fps</td></tr><tr><td>码率</td><td>推荐 / 较高</td><td>口播、静态画面用推荐即可；画面运动剧烈（航拍、运动）选较高</td></tr><tr><td>格式</td><td>MP4 (H.264)</td><td>兼容性最好。需要二次剪辑交付时才导 ProRes 或高码率</td></tr><tr><td>封面</td><td>单独导出静帧</td><td>选表情最夸张或信息最满的一帧，加 6–10 字大标题，封面决定一半点击率</td></tr></table></div></div>
 </article>
 
-<article class="slide" id="slide-14" data-title="把 3 分钟素材剪成 15 秒「干净版」" data-ch="1">
-  <div class="eyebrow">HANDS-ON 01<span>模块 01｜剪映基础 · 10/11 ｜ 全课 14 / 59</span></div>
-  <h1>把 3 分钟素材剪成 15 秒「干净版」 <span class="time-chip">限时 15 分钟</span></h1>
+<article class="slide" id="slide-14" data-title="练习一｜把 3 分钟素材剪成 15 秒「干净版」" data-ch="1">
+  <div class="eyebrow">练习一 · 课堂实操<span>模块 01｜剪映基础 · 10/11 ｜ 全课 14 / 59</span></div>
+  <h1><strong class="practice-label">练习一</strong> 把 3 分钟素材剪成 15 秒「干净版」 <span class="time-chip">限时 15 分钟</span></h1>
   <div class="practice-grid">
     <div>
       <h2>操作步骤</h2>
@@ -216,13 +229,13 @@
   <div class="content"><p class="keyline">检查方法：把成片静音看一遍，只看画面，问自己「观众知不知道自己在哪里」</p><div class="hl-grid hl-c2"><figure><img class="hl-photo" src="assets/hunger-lessons/knee.jpg" alt="膝部附近截断，动作显得局促" width="960" height="540"><figcaption>膝部附近截断，动作显得局促</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/thigh.jpg" alt="提高下边界，在大腿中段取景" width="960" height="540"><figcaption>提高下边界，在大腿中段取景</figcaption></figure></div><div class="cards cols-2"><div class="card"><span class="idx">01</span><h3>同景别硬切</h3><p>两个几乎一样的机位直接切，画面「跳」。补救：中间插一个反应镜头或道具特写隔开。</p></div><div class="card"><span class="idx">02</span><h3>全程一个景别</h3><p>从头到尾中景，像监控录像。哪怕素材只有一种景别，也要靠裁剪放大做出「伪特写」。</p></div><div class="card"><span class="idx">03</span><h3>特写滥用</h3><p>整条片子全是怼脸，观众会焦虑窒息。特写是盐，只在关键时刻撒。</p></div><div class="card"><span class="idx">04</span><h3>裁在关节处</h3><p>构图把人物切在脖子、腰、膝盖、脚踝上，视觉上极不舒服。要么切在关节之间，要么完整保留。</p></div></div></div>
 </article>
 
-<article class="slide" id="slide-25" data-title="同一场景，两种景别剪法" data-ch="2">
-  <div class="eyebrow">HANDS-ON 02<span>模块 02｜景别 · 10/10 ｜ 全课 25 / 59</span></div>
-  <h1>同一场景，两种景别剪法 <span class="time-chip">限时 15 分钟</span></h1>
+<article class="slide" id="slide-25" data-title="练习二｜同一场景，两种景别剪法" data-ch="2">
+  <div class="eyebrow">练习二 · 课堂实操<span>模块 02｜景别 · 10/10 ｜ 全课 25 / 59</span></div>
+  <h1><strong class="practice-label">练习二</strong> 同一场景，两种景别剪法 <span class="time-chip">限时 15 分钟</span></h1>
   <div class="practice-grid">
     <div>
       <h2>操作步骤</h2>
-      <div class="row-cards"><div class="row-card"><span class="idx">1</span><div><p>打开素材包 02（同一场景的远/全/中/近/特五个素材）</p></div></div><div class="row-card"><span class="idx">2</span><div><p>版本 A：按「远→全→中→近→特」递进式排序，总长 15 秒</p></div></div><div class="row-card"><span class="idx">3</span><div><p>版本 B：按「特→近→中→全→远」留白式排序，总长 15 秒</p></div></div><div class="row-card"><span class="idx">4</span><div><p>两版都用同一段音乐、同一组字幕，只改景别顺序</p></div></div><div class="row-card"><span class="idx">5</span><div><p>连续播放两版，记录情绪感受的差异</p></div></div></div>
+      <div class="row-cards"><div class="row-card"><span class="idx">1</span><div><p>下载本页的蒙太奇测试素材包，选一组景别有变化的镜头，两版都用这组镜头</p></div></div><div class="row-card"><span class="idx">2</span><div><p>版本 A：按「远→全→中→近→特」递进式排序，总长 15 秒</p></div></div><div class="row-card"><span class="idx">3</span><div><p>版本 B：按「特→近→中→全→远」留白式排序，总长 15 秒</p></div></div><div class="row-card"><span class="idx">4</span><div><p>两版都用同一段音乐、同一组字幕，只改景别顺序</p></div></div><div class="row-card"><span class="idx">5</span><div><p>连续播放两版，记录情绪感受的差异</p></div></div></div>
     </div>
     <div class="criteria">
       <h2>交付标准</h2>
@@ -230,7 +243,7 @@
     </div>
   </div>
   <p class="notice">提示：同一个素材，只改顺序就能改变情绪——这是剪辑最便宜也最有效的权力。</p><div class="hl-set"><h4>A　递进式</h4><div class="hl-grid hl-c3"><figure><img class="hl-photo" src="assets/hunger-lessons/prairie.jpg" alt="远景 · 看见荒原" width="960" height="540"><figcaption>远景 · 看见荒原</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/stand.jpg" alt="全景 · 看见两人全身" width="960" height="540"><figcaption>全景 · 看见两人全身</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/waist.jpg" alt="中景 · 看见转身" width="960" height="540"><figcaption>中景 · 看见转身</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/turn.jpg" alt="近景 · 读伯蒂的表情" width="960" height="540"><figcaption>近景 · 读伯蒂的表情</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/eyes.jpg" alt="特写 · 追随她的视线" width="960" height="540"><figcaption>特写 · 追随她的视线</figcaption></figure></div></div><div class="hl-set"><h4>B　留白式</h4><div class="hl-grid hl-c3"><figure><img class="hl-photo" src="assets/hunger-lessons/eyes.jpg" alt="特写 · 追随她的视线" width="960" height="540"><figcaption>特写 · 追随她的视线</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/turn.jpg" alt="近景 · 读伯蒂的表情" width="960" height="540"><figcaption>近景 · 读伯蒂的表情</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/waist.jpg" alt="中景 · 看见转身" width="960" height="540"><figcaption>中景 · 看见转身</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/stand.jpg" alt="全景 · 看见两人全身" width="960" height="540"><figcaption>全景 · 看见两人全身</figcaption></figure><figure><img class="hl-photo" src="assets/hunger-lessons/prairie.jpg" alt="远景 · 看见荒原" width="960" height="540"><figcaption>远景 · 看见荒原</figcaption></figure></div></div>
-  <p class="notice">第 25 页练习素材包：<a class="download-pack" href="https://113eos.github.io/ai-editing-basics/assets/downloads/%E8%92%99%E5%A4%AA%E5%A5%87%E6%B5%8B%E8%AF%95%E7%B4%A0%E6%9D%90%E5%8C%85.zip" download>下载蒙太奇测试素材包（ZIP，约 70 MB）</a></p>
+  <p class="notice">练习二素材：<a class="download-pack" href="https://113eos.github.io/ai-editing-basics/assets/downloads/%E8%92%99%E5%A4%AA%E5%A5%87%E6%B5%8B%E8%AF%95%E7%B4%A0%E6%9D%90%E5%8C%85.zip" download>下载蒙太奇测试素材包（ZIP，约 70 MB）</a></p>
 </article>
 
 <article class="slide" id="slide-26" data-title="模块 03｜进阶技法：让镜头「咬得住」" data-ch="3">
@@ -315,13 +328,13 @@
   <div class="content"><p class="keyline">检验方法：把成片给别人看，问「你记得这里是怎么转的吗」——不记得，就是好转场</p><div class="row-cards"><div class="row-card"><span class="idx">01</span><div><h3>90% 的切口应该是硬切</h3><p>硬切是最不打扰观众的转场。观众习惯了，根本不会注意。</p></div></div><div class="row-card"><span class="idx">02</span><div><h3>叠化只用于「时间流逝」</h3><p>同一个场景、同一机位、隔了一段时间——叠化是最自然的表达。</p></div></div><div class="row-card"><span class="idx">03</span><div><h3>花式转场只在「段落切换」用</h3><p>翻页、闪白、缩放，一条片子最多 2–3 次，用在章节之间，不要用在句子之间。</p></div></div><div class="row-card"><span class="idx">04</span><div><h3>最高级的转场是「内容转场」</h3><p>用形状、动作、声音、颜色的匹配完成切换，观众根本感觉不到「这里有个转场」。</p></div></div><div class="row-card"><span class="idx">05</span><div><h3>转场服务于叙事，不服务于炫技</h3><p>如果一个转场需要观众注意到它，那它多半是错的。</p></div></div></div></div>
 </article>
 
-<article class="slide" id="slide-38" data-title="把平铺直叙改成有节奏的 30 秒" data-ch="3">
-  <div class="eyebrow">HANDS-ON 03<span>模块 03｜进阶技法 · 13/13 ｜ 全课 38 / 59</span></div>
-  <h1>把平铺直叙改成有节奏的 30 秒 <span class="time-chip">限时 15 分钟</span></h1>
+<article class="slide" id="slide-38" data-title="练习三｜把平铺直叙改成有节奏的 30 秒" data-ch="3">
+  <div class="eyebrow">练习三 · 课堂实操<span>模块 03｜进阶技法 · 13/13 ｜ 全课 38 / 59</span></div>
+  <h1><strong class="practice-label">练习三</strong> 把平铺直叙改成有节奏的 30 秒 <span class="time-chip">限时 15 分钟</span></h1>
   <div class="practice-grid">
     <div>
       <h2>操作步骤</h2>
-      <div class="row-cards"><div class="row-card"><span class="idx">1</span><div><p>打开素材包 03（一段 2 分钟的平铺素材，同机位、无节奏）</p></div></div><div class="row-card"><span class="idx">2</span><div><p>先用跳切把 2 分钟压到 30 秒，删掉所有过程</p></div></div><div class="row-card"><span class="idx">3</span><div><p>找 3 个动作衔接点，用动作匹配替换掉硬切</p></div></div><div class="row-card"><span class="idx">4</span><div><p>给旁白做 2 处 L-cut：声音延续到下一个反应镜头</p></div></div><div class="row-card"><span class="idx">5</span><div><p>配一段有明确鼓点的音乐，用自动踩点，只卡 8 个关键点（不要全卡）</p></div></div><div class="row-card"><span class="idx">6</span><div><p>导出后对比原片，记录改了什么</p></div></div></div>
+      <div class="row-cards"><div class="row-card"><span class="idx">1</span><div><p>准备练习素材（一段 2 分钟的平铺素材，同机位、无节奏）</p></div></div><div class="row-card"><span class="idx">2</span><div><p>先用跳切把 2 分钟压到 30 秒，删掉所有过程</p></div></div><div class="row-card"><span class="idx">3</span><div><p>找 3 个动作衔接点，用动作匹配替换掉硬切</p></div></div><div class="row-card"><span class="idx">4</span><div><p>给旁白做 2 处 L-cut：声音延续到下一个反应镜头</p></div></div><div class="row-card"><span class="idx">5</span><div><p>配一段有明确鼓点的音乐，用自动踩点，只卡 8 个关键点（不要全卡）</p></div></div><div class="row-card"><span class="idx">6</span><div><p>导出后对比原片，记录改了什么</p></div></div></div>
     </div>
     <div class="criteria">
       <h2>交付标准</h2>
@@ -329,7 +342,7 @@
     </div>
   </div>
   <p class="notice">提示：先做完，再做好。第一版一定是粗糙的，这很正常。</p>
-  <p class="notice">本课文件夹中暂未找到素材包 03。</p>
+  <p class="notice">素材包尚未上传。需一段约 2 分钟的原片。</p>
 </article>
 
 <article class="slide" id="slide-39" data-title="模块 04｜AI 音乐：为画面定制配乐" data-ch="4">
@@ -390,13 +403,13 @@
   <div class="content"><p class="keyline">顺序不能反：先裁长度，再对高潮，最后混音。反过来做会反复返工</p><figure class="hl-chart"><img src="assets/hunger-lessons/music.svg" alt="剪映音量关键帧示意｜让音乐给对白留位置" width="800" height="222"></figure><div class="cards cols-4"><div class="card"><span class="idx">01</span><h3>裁</h3><p>去掉首尾多余的静音与残响，把长度裁到刚好覆盖画面。宁可短一点再循环，不要长出来硬拖。</p></div><div class="card"><span class="idx">02</span><h3>对</h3><p>把副歌（Drop）对齐到片子的情绪爆点，而不是对齐到开头。先定高潮，再往前推。</p></div><div class="card"><span class="idx">03</span><h3>压</h3><p>BGM 压到 -18 ~ -24 dB，在有人声的段落用关键帧再降 2–3 dB（手动做「侧链」效果）。</p></div><div class="card"><span class="idx">04</span><h3>收</h3><p>开头 1 秒淡入、结尾 2 秒淡出。所有切口加 0.05 秒交叉淡化，避免爆音。</p></div></div></div>
 </article>
 
-<article class="slide" id="slide-47" data-title="为同一段视频做三版 BGM" data-ch="4">
-  <div class="eyebrow">HANDS-ON 04<span>模块 04｜AI 音乐 · 09/09 ｜ 全课 47 / 59</span></div>
-  <h1>为同一段视频做三版 BGM <span class="time-chip">限时 10 分钟</span></h1>
+<article class="slide" id="slide-47" data-title="练习四｜为同一段视频做三版 BGM" data-ch="4">
+  <div class="eyebrow">练习四 · 课堂实操<span>模块 04｜AI 音乐 · 09/09 ｜ 全课 47 / 59</span></div>
+  <h1><strong class="practice-label">练习四</strong> 为同一段视频做三版 BGM <span class="time-chip">限时 10 分钟</span></h1>
   <div class="practice-grid">
     <div>
       <h2>操作步骤</h2>
-      <div class="row-cards"><div class="row-card"><span class="idx">1</span><div><p>打开素材包 04（一段 45 秒无音乐的画面）</p></div></div><div class="row-card"><span class="idx">2</span><div><p>用七要素公式写 3 条提示词：温暖 / 紧张 / 孤独</p></div></div><div class="row-card"><span class="idx">3</span><div><p>分别在剪映 AI 音乐或海绵音乐生成，各选 1 版</p></div></div><div class="row-card"><span class="idx">4</span><div><p>三版都对齐到同一画面，副歌对齐到同一个动作点</p></div></div><div class="row-card"><span class="idx">5</span><div><p>做音量处理：BGM 压到 -20 dB，有人声处再降 3 dB</p></div></div><div class="row-card"><span class="idx">6</span><div><p>连续播放三版，判断哪一版最贴合画面意图</p></div></div></div>
+      <div class="row-cards"><div class="row-card"><span class="idx">1</span><div><p>准备练习素材（一段 45 秒无音乐的画面）</p></div></div><div class="row-card"><span class="idx">2</span><div><p>用七要素公式写 3 条提示词：温暖 / 紧张 / 孤独</p></div></div><div class="row-card"><span class="idx">3</span><div><p>分别在剪映 AI 音乐或海绵音乐生成，各选 1 版</p></div></div><div class="row-card"><span class="idx">4</span><div><p>三版都对齐到同一画面，副歌对齐到同一个动作点</p></div></div><div class="row-card"><span class="idx">5</span><div><p>做音量处理：BGM 压到 -20 dB，有人声处再降 3 dB</p></div></div><div class="row-card"><span class="idx">6</span><div><p>连续播放三版，判断哪一版最贴合画面意图</p></div></div></div>
     </div>
     <div class="criteria">
       <h2>交付标准</h2>
@@ -429,7 +442,7 @@ AI 音乐提示词（中文，可直接复制到音乐工具）
 
 【短剧剧本 / 单场戏 / 短句】
 把内容粘贴在这里</pre></div><p class="notice">使用顺序：先把这段模板和剧本发给聊天 AI；再从回复中复制“AI 音乐提示词”到音乐生成工具。整集多段情绪用 Cue 分别生成；同一场戏要比较时，让三版保持时长和用途一致。</p></div>
-  <p class="notice">本课文件夹中暂未找到素材包 04。</p>
+  <p class="notice">素材包尚未上传。需一段 45 秒无配乐画面。</p>
 </article>
 
 <article class="slide" id="slide-48" data-title="模块 05｜AI 音效：让画面「有重量」" data-ch="5">
@@ -484,13 +497,13 @@ AI 音乐提示词（中文，可直接复制到音乐工具）
   <div class="content"><p class="keyline">这八个位置覆盖了一条 60 秒短片 80% 的音效需求</p><div class="table-wrap"><table><tr><th>位置</th><th>放什么</th><th>做法与要点</th></tr><tr><td>01 片头第一帧</td><td>环境底噪</td><td>先入 0.5 秒再出画面。别让片子从绝对安静开始，否则画面像在真空里</td></tr><tr><td>02 每次转场</td><td>Whoosh / 低频 Hit</td><td>给切换一个「物理理由」。音量不用大，只要有</td></tr><tr><td>03 文字 / 标题出现</td><td>轻「哒」或「叮」</td><td>让信息层有落点，观众会不自觉地把注意力交给文字</td></tr><tr><td>04 人物动作落点</td><td>动作拟音</td><td>坐下、放杯、关门——动作结束那一帧必须有声音，否则动作「没有重量」</td></tr><tr><td>05 情绪转折前</td><td>Riser 渐强</td><td>低频或噪声渐强，把情绪推上去，再交给音乐副歌</td></tr><tr><td>06 关键道具特写</td><td>材质特写音</td><td>放大纸张、金属、水声。给了特写却不给声音，等于浪费一个镜头</td></tr><tr><td>07 节奏空档</td><td>环境声填补</td><td>音乐停顿处补一层底噪，避免「真空」造成的突兀感</td></tr><tr><td>08 片尾最后一帧</td><td>余韵 / 渐弱</td><td>声音比画面晚 0.5–1 秒结束，余味就出来了</td></tr></table></div></div>
 <div class="resource-download"><strong>补充讲义｜短剧中的音乐音效</strong><p>了解短剧配乐与音效的选择、情绪变化、对白空间和声音层次，并参考案例完成声音设计。</p><div class="resource-actions"><a href="assets/downloads/短剧中的音乐音效.pdf" target="_blank" rel="noopener">在线打开 PDF</a><a href="assets/downloads/短剧中的音乐音效.pdf" download>下载 PDF</a></div></div></article>
 
-<article class="slide" id="slide-55" data-title="给无声短片做完整声音设计" data-ch="5">
-  <div class="eyebrow">HANDS-ON 05<span>模块 05｜AI 音效 · 08/08 ｜ 全课 55 / 59</span></div>
-  <h1>给无声短片做完整声音设计 <span class="time-chip">限时 10 分钟</span></h1>
+<article class="slide" id="slide-55" data-title="练习五｜给无声短片做完整声音设计" data-ch="5">
+  <div class="eyebrow">练习五 · 课堂实操<span>模块 05｜AI 音效 · 08/08 ｜ 全课 55 / 59</span></div>
+  <h1><strong class="practice-label">练习五</strong> 给无声短片做完整声音设计 <span class="time-chip">限时 10 分钟</span></h1>
   <div class="practice-grid">
     <div>
       <h2>操作步骤</h2>
-      <div class="row-cards"><div class="row-card"><span class="idx">1</span><div><p>打开素材包 05（60 秒无声短片，含 6 个场景切换）</p></div></div><div class="row-card"><span class="idx">2</span><div><p>先铺 L1 环境底噪：每个场景一条，交叉淡化衔接</p></div></div><div class="row-card"><span class="idx">3</span><div><p>再补 L2 拟音：至少 6 个动作音（脚步、开门、放下物体等）</p></div></div><div class="row-card"><span class="idx">4</span><div><p>加 L3 强调音：3 处转场 + 2 处文字出现</p></div></div><div class="row-card"><span class="idx">5</span><div><p>音效对位：全部提前 2–3 帧，转场音跨过切口</p></div></div><div class="row-card"><span class="idx">6</span><div><p>混音：底噪 -27dB、BGM -20dB、拟音 -8dB、点睛 -14dB</p></div></div></div>
+      <div class="row-cards"><div class="row-card"><span class="idx">1</span><div><p>准备练习素材（60 秒无声短片，含 6 个场景切换）</p></div></div><div class="row-card"><span class="idx">2</span><div><p>先铺 L1 环境底噪：每个场景一条，交叉淡化衔接</p></div></div><div class="row-card"><span class="idx">3</span><div><p>再补 L2 拟音：至少 6 个动作音（脚步、开门、放下物体等）</p></div></div><div class="row-card"><span class="idx">4</span><div><p>加 L3 强调音：3 处转场 + 2 处文字出现</p></div></div><div class="row-card"><span class="idx">5</span><div><p>音效对位：全部提前 2–3 帧，转场音跨过切口</p></div></div><div class="row-card"><span class="idx">6</span><div><p>混音：底噪 -27dB、BGM -20dB、拟音 -8dB、点睛 -14dB</p></div></div></div>
     </div>
     <div class="criteria">
       <h2>交付标准</h2>
@@ -498,7 +511,7 @@ AI 音乐提示词（中文，可直接复制到音乐工具）
     </div>
   </div>
   <p class="notice">提示：先做加法（把所有该有的声音放上去），再做减法（删掉一半）。</p>
-  <p class="notice">本课文件夹中暂未找到素材包 05。</p>
+  <p class="notice">素材包尚未上传。需一条含 6 次场景切换的 60 秒无声短片。</p>
 </article>
 
 <article class="slide" id="slide-56" data-title="模块 06｜收尾：作业与进阶路径" data-ch="6">
@@ -560,6 +573,7 @@ AI 音乐提示词（中文，可直接复制到音乐工具）
     <div class="material-gap"><b>评分表</b><small>完整评分表见第 57 页。独立文件在本课文件夹中暂未找到。</small></div>
   </div>
 </aside>
+<dialog id="practice-list" aria-labelledby="practice-title"><form method="dialog"><h2 id="practice-title">课堂练习（5 项）</h2><button autofocus>关闭</button></form><ol><li><a class="practice-jump" href="#slide-14">练习一｜剪一条 15 秒干净版 <small>第 14 页 ↗</small></a><p>删去重复和无效片段，校对字幕，导出一条 12–15 秒短片。</p><a download href="assets/downloads/%E7%B4%A0%E6%9D%90%E5%8C%8501-%E6%A1%88%E4%BE%8B1.zip">下载案例一素材包（ZIP）</a></li><li><a class="practice-jump" href="#slide-25">练习二｜同一组镜头，两种景别顺序 <small>第 25 页 ↗</small></a><p>用蒙太奇测试素材剪两版，每版 12–15 秒。保持音乐相同，比较由远到近和由近到远的感受。</p><a download href="assets/downloads/%E8%92%99%E5%A4%AA%E5%A5%87%E6%B5%8B%E8%AF%95%E7%B4%A0%E6%9D%90%E5%8C%85.zip">下载蒙太奇测试素材包（ZIP）</a></li><li><a class="practice-jump" href="#slide-38">练习三｜把 2 分钟素材剪成 30 秒 <small>第 38 页 ↗</small></a><p>练跳切、动作匹配和 L-cut，再挑关键鼓点落剪。</p><small>素材包尚未上传 · 需一段约 2 分钟的原片</small></li><li><a class="practice-jump" href="#slide-47">练习四｜给同一段画面做三版配乐 <small>第 47 页 ↗</small></a><p>为同一段 45 秒画面分别配上温暖、紧张、孤独三种音乐。</p><small>素材包尚未上传 · 需一段 45 秒无配乐画面</small></li><li><a class="practice-jump" href="#slide-55">练习五｜给无声短片做声音设计 <small>第 55 页 ↗</small></a><p>给 60 秒短片铺环境声、配动作音，给转场和文字加提示音。</p><small>素材包尚未上传 · 需一条含 6 次场景切换的 60 秒无声短片</small></li></ol></dialog>
 <nav class="pager">
   <button id="prev" type="button">← 上一页</button>
   <button id="pagecount" type="button" aria-label="打开目录"></button>
@@ -567,5 +581,16 @@ AI 音乐提示词（中文，可直接复制到音乐工具）
 </nav>
 
 <script src="assets/site.js" defer></script>
+<script>
+const practiceList = document.getElementById('practice-list');
+document.getElementById('practicebtn').addEventListener('click', () => {
+  for (const id of ['coursemap', 'directory', 'materials']) document.getElementById(id).hidden = true;
+  practiceList.showModal();
+});
+practiceList.addEventListener('click', event => {
+  if (event.target.closest('.practice-jump')) practiceList.close();
+});
+practiceList.addEventListener('keydown', event => event.stopPropagation());
+</script>
 </body>
 </html>
