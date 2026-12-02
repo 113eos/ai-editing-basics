@@ -208,6 +208,8 @@ html,body{font-size:19px;line-height:1.65}
 #slide-9 .content{max-width:min(1320px, calc(100vw - 48px));}
 #slide-12 .content{max-width:min(1320px, calc(100vw - 48px));}
 .audio-figure img{max-height:min(72svh, 920px);}
+#slide-41 .content{max-width:min(1320px, calc(100vw - 48px));}
+.music-figure img{max-height:min(72svh, 920px);}
 
 /* 第 29 页：官方影片外链卡片，不内嵌下载文件 */
 .film-link{margin:16px 0 22px;background:#fff;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
