@@ -8,8 +8,8 @@
  const slides=[...document.querySelectorAll('.slide')], map=document.getElementById('coursemap'), dir=document.getElementById('directory'), materials=document.getElementById('materials'), items=document.getElementById('directory-items');
  const groups=new Map();
  slides.forEach((s,i)=>{const c=s.dataset.ch; if(!groups.has(c))groups.set(c,[]);const a=document.createElement('a');a.href='#slide-'+(i+1);a.dataset.slide=String(i+1);a.innerHTML=`<small>${String(i+1).padStart(2,'0')}</small><span>${s.dataset.title}</span>`;groups.get(c).push(a)});
- const names=['开场 / 目标','剪映基础 / 工程与操作','景别 / 镜头语言','进阶技法 / 节奏与蒙太奇','AI 音乐 / 配乐设计','AI 音效 / 声音设计','收尾 / 作业'];
- const summaries=['10′','45′','35′','35′','30′','20′','5′'];
+ const names=['开场 / 目标','剪映基础 / 工程与操作','景别 / 镜头语言','进阶技法 / 节奏与蒙太奇','AI 音乐 / 配乐设计','AI 音效 / 声音设计','包装与效率工作流','收尾 / 作业'];
+ const summaries=['10′','45′','35′','35′','30′','20′','30′','5′'];
  const mapItems=document.getElementById('map-items');
  groups.forEach((links,c)=>{const g=document.createElement('section');g.className='directory-group';const h=document.createElement('h3');h.textContent=names[+c]||'课程内容';g.append(h,...links);items.append(g);const first=links[0]?.href.match(/slide-(\d+)/)?.[1];if(first){const card=document.createElement('a');card.className='mapcard';card.href='#slide-'+first;card.dataset.slide=first;card.innerHTML=`<span>${String(+c).padStart(2,'0')} / ${links.length} 页</span><b>${names[+c]||'课程内容'}</b><small>${summaries[+c]||''}</small><small>第 ${first} 页起 · 点击进入</small>`;mapItems.append(card)}});
  const materialCard=document.createElement('button');materialCard.type='button';materialCard.className='mapcard material-mapcard';materialCard.dataset.openMaterials='';materialCard.innerHTML='<span>课程配套物料</span><b>资料</b><small>练习素材包 · 提示词手册 · 检查清单 · 评分表</small><small>点击查看</small>';mapItems.append(materialCard);
