@@ -226,7 +226,6 @@ html,body{font-size:19px;line-height:1.65}
 
 .resource-download{margin:22px 0;padding:18px 20px;background:#fff;border:1px solid var(--rule);border-left:4px solid var(--blue);border-radius:3px;max-width:900px}.resource-download>strong{font-size:17px}.resource-download p{margin:7px 0 12px!important;color:var(--muted);font-size:15px}.resource-actions{display:flex;gap:10px;flex-wrap:wrap}.resource-actions a{display:inline-block;padding:8px 13px;background:var(--blue);color:#fff;text-decoration:none;font-size:14px;font-weight:700}.resource-actions a:hover{background:var(--blue2)}@media(max-width:800px){.resource-download{padding:14px}.resource-actions a{flex:1;text-align:center}}
 
-/* Slide 46: 1280×720 demo under the four steps, kept to 16:9 and shorter than the step row. */
-#slide-46 .example-media{width:min(800px,100%,calc(min(36svh,405px) * 16 / 9));max-width:min(800px,100%);margin:16px 0 4px}
-#slide-46 .example-media video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:none;margin:0;object-fit:contain;background:#101827}
-#slide-46 .example-media figcaption a{color:var(--blue);font-weight:700}
+/* Slide 47: same 1280×720 16:9 player, now at the bottom of the join page. */
+#slide-47 .example-media{width:min(800px,100%,calc(min(36svh,405px) * 16 / 9));max-width:min(800px,100%);margin:16px 0 4px}
+#slide-47 .example-media video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:none;margin:0;object-fit:contain;background:#101827}
